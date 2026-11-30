@@ -5,3 +5,4 @@
 <img width="248" height="221" alt="image" src="https://github.com/user-attachments/assets/84751af7-b9ce-410d-b578-cd9963d5f093" />
 
 # 실습 과제 3
+<img width="309" height="67" alt="image" src="https://github.com/user-attachments/assets/7e9690b6-45b6-4676-86df-16a74d0f0232" />
