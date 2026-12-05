@@ -31,5 +31,6 @@
 - 입력 버퍼에 abcde\n이 저장되어 있으므로 새로운 키보드 입력을 기다리지 않고 버퍼에 남아 있는 문자를 순서대로 하나씩 읽는다. 반복문이 5번 실행되면 a, b, c, d, e가 차례대로 출력되고 줄바꿈 문자는 버퍼에 남는다.
 
 # 실습 과제 5
+<img width="387" height="76" alt="image" src="https://github.com/user-attachments/assets/6fcca1bd-9eba-4a72-b018-1939615d06bd" />
 
 
