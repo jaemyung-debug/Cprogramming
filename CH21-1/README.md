@@ -28,6 +28,7 @@
 <img width="261" height="89" alt="image" src="https://github.com/user-attachments/assets/e80dbc53-13d3-484a-b328-6cfafa856a6c" />
 
 # 실습 과제 4
+- 입력 버퍼에 abcde\n이 저장되어 있으므로 새로운 키보드 입력을 기다리지 않고 버퍼에 남아 있는 문자를 순서대로 하나씩 읽는다. 반복문이 5번 실행되면 a, b, c, d, e가 차례대로 출력되고 줄바꿈 문자는 버퍼에 남는다.
 
 # 실습 과제 5
 
