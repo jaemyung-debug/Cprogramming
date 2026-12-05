@@ -22,4 +22,6 @@
 - printf 함수: 지정된 형식에 맞게 데이터를 문자열로 변환하여 출력 스트림에 기록한다. 운영체제는 출력 장치로 데이터가 전달되도록 지원한다. 출력 버퍼를 사용하는 경우 버퍼의 데이터가 실제로 출력되는 시점은 버퍼링 방식 등에 따라 달라진다.
 
 # 실습 과제 2
+<img width="208" height="160" alt="image" src="https://github.com/user-attachments/assets/ae394beb-4fc9-4f5c-8ac5-ad019ddd3c53" />
 
+# 실습 과제 3
